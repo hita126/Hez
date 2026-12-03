@@ -19,7 +19,7 @@
 </div>
 
 <!-- hez-current-release:start -->
-**当前版本：Hez 3.0（Build 50）· 免费 · 正式版** · [下载](https://hitaing.top/download) · [查看 SHA-256](https://hitaing.top/updates/public-preview.json)
+**当前版本：Hez 3.1（Build 51）· 免费 · 正式版** · [下载](https://hitaing.top/download) · [查看 SHA-256](https://hitaing.top/updates/public-preview.json)
 <!-- hez-current-release:end -->
 
 <p align="center">
@@ -31,7 +31,7 @@
 
 ## 为什么是 Hez
 
-Mac 上的小工具越装越多，菜单栏挤满图标，每个都有自己的设置页和权限弹窗。Hez 把日常最常用的九项能力收进同一个 App：
+Mac 上的小工具越装越多，菜单栏挤满图标，每个都有自己的设置页和权限弹窗。Hez 把十项日常能力收进同一个 App。
 
 - **一处管理**：每项功能独立启停，权限、诊断、配置导入导出都在同一个地方。
 - **原生手感**：SwiftUI + AppKit 打造，跟随系统深浅色，3.0 起采用统一的液光玻璃界面。
@@ -51,6 +51,7 @@ Mac 上的小工具越装越多，菜单栏挤满图标，每个都有自己的�
 | 📋 | **剪贴板** | 文本、图片、文件历史，搜索、收藏、直接粘贴，底部面板或浮动窗口 |
 | ⚡ | **快捷操作** | 选词翻译、清洁模式（擦键盘时锁定输入）、一键切换音频输出 |
 | 🌡️ | **系统状态** | 菜单栏查看网络、电池、CPU、内存与磁盘（含外接硬盘） |
+| 🪟 | **窗口增强** | Dock 悬停预览、⌥Tab 切换窗口、⌘Tab 预览应用窗口，一键隐藏或恢复窗口 |
 
 ## 界面预览
 
@@ -100,7 +101,7 @@ Mac 上的小工具越装越多，菜单栏挤满图标，每个都有自己的�
         <source media="(prefers-color-scheme: dark)" srcset="assets/screenshots/menubar-dark.png">
         <img src="assets/screenshots/menubar-light.png" width="300" alt="Hez 菜单栏面板">
       </picture>
-      <p align="center"><b>菜单栏</b><br><sub>八个常用功能一键直达，九项功能运行状态一眼看清</sub></p>
+      <p align="center"><b>菜单栏</b><br><sub>打开常用功能，查看运行状态</sub></p>
     </td>
   </tr>
 </table>
@@ -112,7 +113,7 @@ Mac 上的小工具越装越多，菜单栏挤满图标，每个都有自己的�
 1. 从[官网下载页](https://hitaing.top/download)或 [GitHub Releases](https://github.com/hita126/Hez/releases/latest) 下载 DMG（附件里的 `Hez-x.x-xx.dmg`，不是 Source code），可用 SHA-256 校验完整性。
 2. 打开 DMG，把 **Hez** 拖进“应用程序”。
 3. 首次打开如被拦截：**系统设置 → 隐私与安全性 → 仍要打开**（DMG 和 App 各需放行一次）。
-4. 按 Hez “权限”页授予 **辅助功能** 与 **输入监控**；需要 Finder 右键增强时，在系统扩展里启用 Hez RightClick。
+4. 按 Hez “权限”页授予 **辅助功能** 和 **输入监控**。截图和窗口实时预览需要 **屏幕录制**。需要 Finder 右键增强时，在系统扩展里启用 Hez RightClick。
 
 > Hez 免费提供，使用 Apple Development 证书签名，未经 Apple 公证，所以首次打开需要手动放行。请不要为此关闭 macOS 的全局安全检查。
 
@@ -120,25 +121,23 @@ Mac 上的小工具越装越多，菜单栏挤满图标，每个都有自己的�
 
 **系统要求**：macOS 14 或更高版本，Apple 芯片（arm64）。选词翻译需要 macOS 15+。
 
-## 3.0 有什么新变化
+## 3.1 有什么新变化
 
-- **全新液光玻璃界面**：菜单栏面板、设置页、浮层与结果提示风格统一；设置页去掉大段说明，整行可点。
-- **用量新增 Claude**：读取本机 Claude Code 的 Token 用量，有独立浮窗和桌面小组件。
-- **系统状态**：外接硬盘与本机磁盘同样显示；CPU 与内存显示“用量 / 总量 · 已用%”。
-- **更轻、更稳**：剪贴板图片后台处理、多屏平滑滚动更稳、启动台内存更省、右键菜单连续操作更可靠。
+- **窗口增强**提供 Dock 悬停预览、⌥Tab 窗口切换、⌘Tab 预览，以及自定义快捷键隐藏或恢复窗口。默认关闭，可在 Hez 首页开启。
+- 侧边栏按使用场景分组，权限页说明窗口增强用到的系统权限。
 
-从 2.x 升级会保留现有设置，2.x 导出的配置仍可导入。完整记录见 [CHANGELOG.md](CHANGELOG.md) 或[官网更新日志](https://hitaing.top/changelog)。
+现有配置无需迁移，升级后继续沿用。完整记录见 [CHANGELOG.md](CHANGELOG.md) 或[官网更新日志](https://hitaing.top/changelog)。
 
 ## 设计原则
 
 - **原生体验**：优先使用 SwiftUI、AppKit 与 macOS 系统能力，不套网页壳。
 - **本地优先**：可在本机完成的处理不上传；没有账号体系，没有统计 SDK。
-- **清晰可控**：九项功能分别启停，权限状态与诊断集中展示。
+- **清晰可控**：十项功能分别启停，权限状态与诊断集中展示。
 - **轻量**：功能多而不杂，关闭的功能会释放对应的后台任务。
 
 ## 隐私
 
-Hez 不收集个人数据。剪贴板、截图、用量快照、动作面板配置都只保存在你的 Mac 上；联网只有版本检查、Codex 用量（经本机 Codex 服务连接 OpenAI）和你主动触发的操作。详见 [PRIVACY.md](PRIVACY.md) 与[官网隐私政策](https://hitaing.top/privacy)。
+Hez 不收集个人数据。剪贴板、截图、用量快照和动作面板配置都留在你的 Mac 上。窗口预览在本机按需生成，缩略图仅在内存中短时缓存。联网用途包括版本检查、Codex 用量（经本机 Codex 服务连接 OpenAI）和你主动触发的操作。详见 [PRIVACY.md](PRIVACY.md) 与[官网隐私政策](https://hitaing.top/privacy)。
 
 ## 常见问题
 
