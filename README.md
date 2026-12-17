@@ -19,7 +19,7 @@
 </div>
 
 <!-- hez-current-release:start -->
-**当前版本：Hez 3.1（Build 56）· 免费 · 正式版** · [下载](https://hitaing.top/download) · [查看 SHA-256](https://hitaing.top/updates/public-preview.json)
+**当前版本：Hez 3.1（Build 57）· 免费 · 正式版** · [下载](https://hitaing.top/download) · [查看 SHA-256](https://hitaing.top/updates/public-preview.json)
 <!-- hez-current-release:end -->
 
 <p align="center">
@@ -113,7 +113,8 @@ Mac 上的小工具越装越多，菜单栏挤满图标，每个都有自己的�
 1. 从[官网下载页](https://hitaing.top/download)或 [GitHub Releases](https://github.com/hita126/Hez/releases/latest) 下载 DMG（附件里的 `Hez-x.x-xx.dmg`，不是 Source code），可用 SHA-256 校验完整性。
 2. 打开 DMG，把 **Hez** 拖进“应用程序”。
 3. 首次打开如被拦截：**系统设置 → 隐私与安全性 → 仍要打开**（DMG 和 App 各需放行一次）。
-4. 按 Hez “权限”页授予 **辅助功能** 和 **输入监控**。截图和窗口实时预览需要 **屏幕录制**。需要 Finder 右键增强时，在系统扩展里启用 Hez RightClick。
+4. 按 Hez “权限”页授予 **辅助功能** 和 **输入监控**。截图和窗口实时预览需要 **屏幕录制**。需要 Finder 右键增强时，在系统扩展里启用 Hez RightClick；要处理微信等 App 文件夹里的文件，再开启 **完全磁盘访问**（可选）。
+   macOS 27.3 起，系统设置中的“辅助功能”改为“系统与App保护覆盖”。
 
 > Hez 免费提供，使用 Apple Development 证书签名，未经 Apple 公证，所以首次打开需要手动放行。请不要为此关闭 macOS 的全局安全检查。
 
